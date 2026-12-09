@@ -1,5 +1,7 @@
 # repo-store
 
+> **Archived on 2026-12-09.** This code moved into [llm-bridge-server](https://github.com/kayushkin/llm-bridge-server) on 2026-12-02 and lives at [`internal/repositories/repos`](https://github.com/kayushkin/llm-bridge-server/tree/main/internal/repositories/repos). Make changes there; this repository is read-only.
+
 A small Go service that keeps the canonical registry of **repositories and
 their detected signature** — the stable answer to *"what is this repo?"*
 (languages, frameworks, build tools, test tools) as a flat set of tags — plus
